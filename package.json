@@ -1,6 +1,6 @@
 {
-  "name": "gruber-darker",
-  "displayName": "Gruber Darker",
+  "name": "gruber-darker-vsc",
+  "displayName": "Gruber Darker VSCode",
   "description": "A faithful port of the Gruber Darker color theme from Emacs to VS Code. A darker variant of John Gruber's Gruber Dark theme for BBEdit.",
   "version": "0.1.0",
   "publisher": "XiayongLi",
