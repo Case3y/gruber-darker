@@ -1,0 +1,34 @@
+{
+  "name": "gruber-darker",
+  "displayName": "Gruber Darker",
+  "description": "A faithful port of the Gruber Darker color theme from Emacs to VS Code. A darker variant of John Gruber's Gruber Dark theme for BBEdit.",
+  "version": "0.1.0",
+  "publisher": "XiayongLi",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.125.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark-theme"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Case3y/gruber-darker"
+  },
+  "homepage": "http://github.com/Case3y/gruber-darker",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Gruber Darker",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Gruber Darker-color-theme.json"
+      }
+    ]
+  }
+}
