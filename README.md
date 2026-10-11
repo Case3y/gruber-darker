@@ -31,7 +31,14 @@ status bar) to mirror Emacs' `mode-line` / fringe layering.
 ## Install
 
 ### From Marketplace
-*(not published yet)*
+
+Published as `XiayongLi.gruber-darker-vsc`. Install from the
+[VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=XiayongLi.gruber-darker-vsc),
+or from the command line:
+
+```bash
+code --install-extension XiayongLi.gruber-darker-vsc
+```
 
 ### From source (local development)
 1. Clone this repository.
@@ -44,7 +51,7 @@ To package a `.vsix` for side-loading:
 ```bash
 npm install -g @vscode/vsce
 vsce package
-# Then: code --install-extension gruber-darker-0.1.0.vsix
+# Then: code --install-extension gruber-darker-0.2.0.vsix
 ```
 
 ## Tuning
@@ -58,4 +65,6 @@ regex, HTML tags, Markdown) are inferred where Emacs has no direct equivalent.
 
 - Original Emacs theme: Copyright © 2013–2016 Alexey Kutepov, © 2009–2010
   Jason R. Blevins — released under the MIT License.
+- Git status, editor gutter, and diff / merge editor colors are adapted
+  from VS Code's built-in **Dark 2026** default theme (`Code - OSS`, MIT).
 - This port is released under the MIT License.
